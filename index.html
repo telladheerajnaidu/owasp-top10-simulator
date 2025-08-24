@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OWASP Top 10 2021 - Interactive Security Learning</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="container">
+            <div class="nav__content">
+                <div class="nav__brand">
+                    <h2>OWASP Top 10 2021</h2>
+                </div>
+                <div class="nav__menu">
+                    <button class="nav__item" data-section="home">Home</button>
+                    <button class="nav__item" data-section="vulnerabilities">Vulnerabilities</button>
+                    <button class="nav__item" data-section="sandbox">Sandbox</button>
+                    <button class="nav__item" data-section="resources">Resources</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Home Section -->
+        <section id="home" class="section section--active">
+            <div class="container">
+                <div class="hero">
+                    <h1>OWASP Top 10 2021</h1>
+                    <p class="hero__subtitle">Interactive Security Vulnerability Learning Platform</p>
+                    <p>Learn about the most critical web application security risks through hands-on demonstrations and real-world examples.</p>
+                    <div class="hero__actions">
+                        <button class="btn btn--primary" data-section="vulnerabilities">Start Learning</button>
+                        <button class="btn btn--outline" data-section="sandbox">Try Sandbox</button>
+                    </div>
+                </div>
+                
+                <div class="overview">
+                    <h2>What is OWASP Top 10?</h2>
+                    <p>The OWASP Top 10 is a standard awareness document for developers and web application security. It represents a broad consensus about the most critical security risks to web applications.</p>
+                    
+                    <div class="stats">
+                        <div class="stat">
+                            <div class="stat__number">10</div>
+                            <div class="stat__label">Critical Vulnerabilities</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat__number">Interactive</div>
+                            <div class="stat__label">Demos</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat__number">Real-time</div>
+                            <div class="stat__label">Testing</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vulnerabilities Section -->
+        <section id="vulnerabilities" class="section">
+            <div class="container">
+                <div class="section__header">
+                    <h2>OWASP Top 10 Vulnerabilities</h2>
+                    <p>Explore each vulnerability with interactive demonstrations</p>
+                </div>
+                
+                <div class="vulnerability-grid" id="vulnerabilityGrid">
+                    <!-- Will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Individual Vulnerability Detail -->
+        <section id="vulnerability-detail" class="section">
+            <div class="container">
+                <div class="vulnerability-detail" id="vulnerabilityDetail">
+                    <!-- Will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Sandbox Section -->
+        <section id="sandbox" class="section">
+            <div class="container">
+                <div class="section__header">
+                    <h2>Security Testing Sandbox</h2>
+                    <p>Practice and test various security payloads in a safe environment</p>
+                </div>
+                
+                <div class="sandbox">
+                    <div class="sandbox__controls">
+                        <div class="form-group">
+                            <label class="form-label" for="vulnerabilityType">Vulnerability Type</label>
+                            <select class="form-control" id="vulnerabilityType">
+                                <option value="sql">SQL Injection</option>
+                                <option value="xss">Cross-Site Scripting (XSS)</option>
+                                <option value="access">Broken Access Control</option>
+                                <option value="ssrf">Server-Side Request Forgery</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="testPayload">Test Payload</label>
+                            <textarea class="form-control" id="testPayload" rows="3" placeholder="Enter your test payload here..."></textarea>
+                        </div>
+                        
+                        <button class="btn btn--primary" id="runTest">Run Test</button>
+                        <button class="btn btn--outline" id="clearResults">Clear Results</button>
+                    </div>
+                    
+                    <div class="sandbox__results">
+                        <h3>Test Results</h3>
+                        <div id="sandboxResults" class="results-display">
+                            <p>Run a test to see results...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resources Section -->
+        <section id="resources" class="section">
+            <div class="container">
+                <div class="section__header">
+                    <h2>Additional Resources</h2>
+                    <p>Enhance your security knowledge with these valuable resources</p>
+                </div>
+                
+                <div class="resources">
+                    <div class="resource-category">
+                        <h3>Official Documentation</h3>
+                        <ul class="resource-list">
+                            <li><a href="https://owasp.org/Top10/" target="_blank">OWASP Top 10 Official</a></li>
+                            <li><a href="https://owasp.org/www-project-web-security-testing-guide/" target="_blank">OWASP Testing Guide</a></li>
+                            <li><a href="https://owasp.org/www-project-cheat-sheets/" target="_blank">OWASP Cheat Sheets</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="resource-category">
+                        <h3>Security Tools</h3>
+                        <ul class="resource-list">
+                            <li><a href="https://owasp.org/www-project-zap/" target="_blank">OWASP ZAP</a></li>
+                            <li><a href="https://portswigger.net/burp" target="_blank">Burp Suite</a></li>
+                            <li><a href="https://www.netsparker.com/" target="_blank">Netsparker</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="resource-category">
+                        <h3>Security Glossary</h3>
+                        <div class="glossary" id="glossary">
+                            <!-- Will be populated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal for detailed explanations -->
+    <div id="modal" class="modal hidden">
+        <div class="modal__backdrop" id="modalBackdrop"></div>
+        <div class="modal__content">
+            <div class="modal__header">
+                <h3 id="modalTitle">Modal Title</h3>
+                <button class="modal__close" id="modalClose">&times;</button>
+            </div>
+            <div class="modal__body" id="modalBody">
+                Modal content goes here...
+            </div>
+        </div>
+    </div>
+
+    <!-- Progress Indicator -->
+    <div class="progress-indicator" id="progressIndicator">
+        <div class="progress-indicator__bar">
+            <div class="progress-indicator__fill" id="progressFill"></div>
+        </div>
+        <span class="progress-indicator__text" id="progressText">0 / 10 completed</span>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
